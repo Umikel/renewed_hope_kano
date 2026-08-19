@@ -1,0 +1,52 @@
+[01-May-2026 14:15:18 UTC] PHP Warning:  Undefined variable $data in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:15:18 UTC] PHP Warning:  Trying to access array offset on value of type null in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:15:18 UTC] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/config/database.php on line 72
+[01-May-2026 14:17:27 UTC] PHP Warning:  Undefined variable $data in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:17:27 UTC] PHP Warning:  Trying to access array offset on value of type null in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:17:27 UTC] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/config/database.php on line 72
+[01-May-2026 14:17:28 UTC] PHP Warning:  Undefined variable $data in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:17:28 UTC] PHP Warning:  Trying to access array offset on value of type null in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:17:28 UTC] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/config/database.php on line 72
+[01-May-2026 14:17:28 UTC] PHP Warning:  Undefined array key "account_name" in /home2/renewed8/public_html/admin/dashboard.php on line 1012
+[01-May-2026 14:17:28 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/admin/dashboard.php on line 1012
+[01-May-2026 14:17:28 UTC] PHP Warning:  Undefined array key "account_name" in /home2/renewed8/public_html/admin/dashboard.php on line 1012
+[01-May-2026 14:17:28 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/admin/dashboard.php on line 1012
+[01-May-2026 14:17:28 UTC] PHP Warning:  Undefined array key "account_name" in /home2/renewed8/public_html/admin/dashboard.php on line 1012
+[01-May-2026 14:17:28 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/admin/dashboard.php on line 1012
+[01-May-2026 14:17:28 UTC] PHP Warning:  Undefined array key "account_name" in /home2/renewed8/public_html/admin/dashboard.php on line 1012
+[01-May-2026 14:17:28 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/admin/dashboard.php on line 1012
+[01-May-2026 14:17:28 UTC] PHP Warning:  Undefined array key "account_name" in /home2/renewed8/public_html/admin/dashboard.php on line 1012
+[01-May-2026 14:17:28 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/admin/dashboard.php on line 1012
+[01-May-2026 14:17:28 UTC] PHP Warning:  Undefined array key "account_name" in /home2/renewed8/public_html/admin/dashboard.php on line 1012
+[01-May-2026 14:17:28 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/admin/dashboard.php on line 1012
+[01-May-2026 14:17:28 UTC] PHP Warning:  Undefined array key "account_name" in /home2/renewed8/public_html/admin/dashboard.php on line 1012
+[01-May-2026 14:17:28 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/admin/dashboard.php on line 1012
+[01-May-2026 14:17:28 UTC] PHP Warning:  Undefined array key "account_name" in /home2/renewed8/public_html/admin/dashboard.php on line 1012
+[01-May-2026 14:17:28 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/admin/dashboard.php on line 1012
+[01-May-2026 14:17:28 UTC] PHP Warning:  Undefined array key "account_name" in /home2/renewed8/public_html/admin/dashboard.php on line 1012
+[01-May-2026 14:17:28 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/admin/dashboard.php on line 1012
+[01-May-2026 14:17:28 UTC] PHP Warning:  Undefined array key "account_name" in /home2/renewed8/public_html/admin/dashboard.php on line 1012
+[01-May-2026 14:17:28 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/admin/dashboard.php on line 1012
+[01-May-2026 14:21:01 UTC] PHP Warning:  Undefined variable $data in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:21:01 UTC] PHP Warning:  Trying to access array offset on value of type null in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:21:01 UTC] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/config/database.php on line 72
+[01-May-2026 14:21:01 UTC] PHP Warning:  Undefined array key "account_name" in /home2/renewed8/public_html/admin/dashboard.php on line 1012
+[01-May-2026 14:21:01 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/admin/dashboard.php on line 1012
+[01-May-2026 14:21:01 UTC] PHP Warning:  Undefined array key "account_name" in /home2/renewed8/public_html/admin/dashboard.php on line 1012
+[01-May-2026 14:21:01 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/admin/dashboard.php on line 1012
+[01-May-2026 14:21:01 UTC] PHP Warning:  Undefined array key "account_name" in /home2/renewed8/public_html/admin/dashboard.php on line 1012
+[01-May-2026 14:21:01 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/admin/dashboard.php on line 1012
+[01-May-2026 14:21:01 UTC] PHP Warning:  Undefined array key "account_name" in /home2/renewed8/public_html/admin/dashboard.php on line 1012
+[01-May-2026 14:21:01 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/admin/dashboard.php on line 1012
+[01-May-2026 14:21:01 UTC] PHP Warning:  Undefined array key "account_name" in /home2/renewed8/public_html/admin/dashboard.php on line 1012
+[01-May-2026 14:21:01 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/admin/dashboard.php on line 1012
+[01-May-2026 14:21:01 UTC] PHP Warning:  Undefined array key "account_name" in /home2/renewed8/public_html/admin/dashboard.php on line 1012
+[01-May-2026 14:21:01 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/admin/dashboard.php on line 1012
+[01-May-2026 14:21:01 UTC] PHP Warning:  Undefined array key "account_name" in /home2/renewed8/public_html/admin/dashboard.php on line 1012
+[01-May-2026 14:21:01 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/admin/dashboard.php on line 1012
+[01-May-2026 14:21:01 UTC] PHP Warning:  Undefined array key "account_name" in /home2/renewed8/public_html/admin/dashboard.php on line 1012
+[01-May-2026 14:21:01 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/admin/dashboard.php on line 1012
+[01-May-2026 14:21:01 UTC] PHP Warning:  Undefined array key "account_name" in /home2/renewed8/public_html/admin/dashboard.php on line 1012
+[01-May-2026 14:21:01 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/admin/dashboard.php on line 1012
+[01-May-2026 14:21:01 UTC] PHP Warning:  Undefined array key "account_name" in /home2/renewed8/public_html/admin/dashboard.php on line 1012
+[01-May-2026 14:21:01 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/admin/dashboard.php on line 1012

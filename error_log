@@ -1,0 +1,81 @@
+[01-May-2026 03:28:02 UTC] PHP Warning:  Undefined variable $code in /home2/renewed8/public_html/process.php on line 89
+[01-May-2026 03:28:12 UTC] PHP Warning:  Undefined variable $code in /home2/renewed8/public_html/process.php on line 89
+[01-May-2026 03:50:07 UTC] PHP Warning:  Undefined variable $agent_code in /home2/renewed8/public_html/process.php on line 89
+[01-May-2026 12:03:39 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'lga_code' in 'field list' in /home2/renewed8/public_html/config/database.php:104
+Stack trace:
+#0 /home2/renewed8/public_html/config/database.php(104): mysqli->prepare('INSERT INTO pol...')
+#1 /home2/renewed8/public_html/process.php(146): insertCoordinator(Array, Object(mysqli), '102.90.101.77', 'Mozilla/5.0 (Ma...')
+#2 {main}
+  thrown in /home2/renewed8/public_html/config/database.php on line 104
+[01-May-2026 12:03:44 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'lga_code' in 'field list' in /home2/renewed8/public_html/config/database.php:104
+Stack trace:
+#0 /home2/renewed8/public_html/config/database.php(104): mysqli->prepare('INSERT INTO pol...')
+#1 /home2/renewed8/public_html/process.php(146): insertCoordinator(Array, Object(mysqli), '102.90.101.77', 'Mozilla/5.0 (Ma...')
+#2 {main}
+  thrown in /home2/renewed8/public_html/config/database.php on line 104
+[01-May-2026 12:16:07 UTC] PHP Parse error:  Unmatched '}' in /home2/renewed8/public_html/process.php on line 46
+[01-May-2026 12:16:11 UTC] PHP Parse error:  Unmatched '}' in /home2/renewed8/public_html/process.php on line 46
+[01-May-2026 12:17:13 UTC] PHP Parse error:  Unmatched '}' in /home2/renewed8/public_html/process.php on line 46
+[01-May-2026 12:17:17 UTC] PHP Parse error:  Unmatched '}' in /home2/renewed8/public_html/process.php on line 46
+[01-May-2026 12:18:03 UTC] PHP Parse error:  Unmatched '}' in /home2/renewed8/public_html/process.php on line 46
+[01-May-2026 12:18:08 UTC] PHP Parse error:  Unmatched '}' in /home2/renewed8/public_html/process.php on line 46
+[01-May-2026 13:14:48 UTC] PHP Parse error:  syntax error, unexpected identifier "ungogoteamleader01", expecting "]" in /home2/renewed8/public_html/config/database.php on line 78
+[01-May-2026 13:14:54 UTC] PHP Parse error:  syntax error, unexpected identifier "ungogoteamleader01", expecting "]" in /home2/renewed8/public_html/config/database.php on line 78
+[01-May-2026 13:15:22 UTC] PHP Parse error:  syntax error, unexpected identifier "ungogoteamleader01", expecting "]" in /home2/renewed8/public_html/config/database.php on line 78
+[01-May-2026 14:06:29 UTC] PHP Warning:  Undefined variable $data in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:06:29 UTC] PHP Warning:  Trying to access array offset on value of type null in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:06:29 UTC] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/config/database.php on line 72
+[01-May-2026 14:09:06 UTC] PHP Warning:  Undefined variable $data in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:09:06 UTC] PHP Warning:  Trying to access array offset on value of type null in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:09:06 UTC] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/config/database.php on line 72
+[01-May-2026 14:09:06 UTC] PHP Warning:  Undefined variable $data in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:09:06 UTC] PHP Warning:  Trying to access array offset on value of type null in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:09:06 UTC] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/config/database.php on line 72
+[01-May-2026 14:09:38 UTC] PHP Warning:  Undefined variable $data in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:09:38 UTC] PHP Warning:  Trying to access array offset on value of type null in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:09:38 UTC] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/config/database.php on line 72
+[01-May-2026 14:09:38 UTC] PHP Warning:  Undefined variable $data in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:09:38 UTC] PHP Warning:  Trying to access array offset on value of type null in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:09:38 UTC] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/config/database.php on line 72
+[01-May-2026 14:11:23 UTC] PHP Warning:  Undefined variable $data in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:11:23 UTC] PHP Warning:  Trying to access array offset on value of type null in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:11:23 UTC] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/config/database.php on line 72
+[01-May-2026 14:11:32 UTC] PHP Warning:  Undefined variable $data in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:11:32 UTC] PHP Warning:  Trying to access array offset on value of type null in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:11:32 UTC] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/config/database.php on line 72
+[01-May-2026 14:13:09 UTC] PHP Warning:  Undefined variable $data in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:13:09 UTC] PHP Warning:  Trying to access array offset on value of type null in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:13:09 UTC] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/config/database.php on line 72
+[01-May-2026 14:13:10 UTC] PHP Warning:  Undefined variable $data in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:13:10 UTC] PHP Warning:  Trying to access array offset on value of type null in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:13:10 UTC] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/config/database.php on line 72
+[01-May-2026 14:13:41 UTC] PHP Warning:  Undefined variable $data in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:13:41 UTC] PHP Warning:  Trying to access array offset on value of type null in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:13:41 UTC] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/config/database.php on line 72
+[01-May-2026 14:13:42 UTC] PHP Warning:  Undefined variable $data in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:13:42 UTC] PHP Warning:  Trying to access array offset on value of type null in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:13:42 UTC] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/config/database.php on line 72
+[01-May-2026 14:14:39 UTC] PHP Warning:  Undefined variable $data in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:14:39 UTC] PHP Warning:  Trying to access array offset on value of type null in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:14:39 UTC] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/config/database.php on line 72
+[01-May-2026 14:14:55 UTC] PHP Warning:  Undefined variable $data in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:14:55 UTC] PHP Warning:  Trying to access array offset on value of type null in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:14:55 UTC] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/config/database.php on line 72
+[01-May-2026 14:15:05 UTC] PHP Warning:  Undefined variable $data in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:15:05 UTC] PHP Warning:  Trying to access array offset on value of type null in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:15:05 UTC] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/config/database.php on line 72
+[01-May-2026 14:34:42 UTC] PHP Warning:  Undefined variable $data in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:34:42 UTC] PHP Warning:  Trying to access array offset on value of type null in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:34:42 UTC] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/config/database.php on line 72
+[01-May-2026 14:41:12 UTC] PHP Warning:  Undefined variable $data in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:41:12 UTC] PHP Warning:  Trying to access array offset on value of type null in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:41:12 UTC] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/config/database.php on line 72
+[01-May-2026 14:45:23 UTC] PHP Warning:  Undefined variable $data in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:45:23 UTC] PHP Warning:  Trying to access array offset on value of type null in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:45:23 UTC] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/config/database.php on line 72
+[01-May-2026 14:46:03 UTC] PHP Warning:  Undefined variable $data in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:46:03 UTC] PHP Warning:  Trying to access array offset on value of type null in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 14:46:03 UTC] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/config/database.php on line 72
+[01-May-2026 15:27:06 UTC] PHP Warning:  Undefined variable $data in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 15:27:06 UTC] PHP Warning:  Trying to access array offset on value of type null in /home2/renewed8/public_html/config/database.php on line 85
+[01-May-2026 15:27:06 UTC] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in /home2/renewed8/public_html/config/database.php on line 72
